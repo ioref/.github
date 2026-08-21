@@ -1,0 +1,30 @@
+name: Feature request
+description: Something the tools should do that they don't yet.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Which application?
+      options:
+        - ioref-web (the public guides site)
+        - ioref-inventory (stock, counts, the admin)
+        - Not sure / spans both
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the gap?
+      description: What are you trying to do that the tools don't support today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you want instead?
+      description: A rough shape is fine — this doesn't need to be a spec.
+    validations:
+      required: false

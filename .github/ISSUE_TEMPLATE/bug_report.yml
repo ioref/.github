@@ -1,0 +1,44 @@
+name: Bug report
+description: Something is broken — a page 500s, a page renders wrong, stock is out of sync.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A wrong part number, a broken image, or stale guide text is a content
+        issue, not a bug — open it against **ioref-web**'s `content/` instead
+        and it'll get fixed faster.
+
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Which application?
+      options:
+        - ioref-web (the public guides site)
+        - ioref-inventory (stock, counts, the admin)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the URL if there is one.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, browser, whether it's reproducible.
+    validations:
+      required: false
